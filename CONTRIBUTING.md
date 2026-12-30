@@ -1,6 +1,8 @@
 # Contributing to Go CASL
 
-We welcome contributions! Please follow these guidelines.
+We welcome bug reports, feature requests, and feedback: [open an issue](https://github.com/Infisical/gocasl/issues/new). We no longer accept external pull requests. See our [contributing guide](https://infisical.com/docs/contributing/getting-started/overview) for why we made this decision.
+
+The rest of this page is for the Infisical team.
 
 ## Development Setup
 
@@ -15,9 +17,6 @@ We welcome contributions! Please follow these guidelines.
 
 ## Pull Requests
 
-1. Fork the repo.
-2. Create a feature branch.
-3. Commit your changes.
-4. Push and create a PR.
-
-Thank you!
+1. Create a feature branch.
+2. Commit your changes.
+3. Push and create a PR.
